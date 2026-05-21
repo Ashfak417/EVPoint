@@ -1,0 +1,53 @@
+export const initialMockBookings = [
+  {
+    id: "BK001",
+    stationName: "Volt Charge (Keells)",
+    stationAddress: "123 Beach Road, Matara, Sri Lanka",
+    vehicle: "BYD Atto 3 2024",
+    chargerType: "Tesla Plug",
+    chargingMode: "DC",
+    maxPower: "50 kW",
+    bookingDate: "2026-05-15",
+    arrivalTime: "10:00 AM",
+    duration: "1 Hour",
+    amount: 2500,
+    tax: 0,
+    total: 2500,
+    paymentMethod: "Card",
+    status: "upcoming"
+  },
+  {
+    id: "BK002",
+    stationName: "Central Expy Fast Charge",
+    stationAddress: "Central Expressway, Exit 4, Matara",
+    vehicle: "Nissan Leaf",
+    chargerType: "CHAdeMO",
+    chargingMode: "DC",
+    maxPower: "50 kW",
+    bookingDate: "2026-05-10",
+    arrivalTime: "02:30 PM",
+    duration: "30 mins",
+    amount: 1000,
+    tax: 0,
+    total: 1000,
+    paymentMethod: "Digital Wallet",
+    status: "completed"
+  },
+  {
+    id: "BK003",
+    stationName: "Texas A&M Station",
+    stationAddress: "University Drive, Killeen",
+    vehicle: "Tesla Model 3",
+    chargerType: "Tesla Plug",
+    chargingMode: "AC",
+    maxPower: "22 kW",
+    bookingDate: "2026-05-01",
+    arrivalTime: "09:00 AM",
+    duration: "2 Hours",
+    amount: 4500,
+    tax: 0,
+    total: 4500,
+    paymentMethod: "Pay on Visit",
+    status: "canceled"
+  }
+];
